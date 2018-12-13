@@ -3,7 +3,10 @@ The AppliedMagnetizingField class provides functionality for describing the appl
 2) Each following line describes the x location, y location, x direction, and y direction of each magnetic dipole.
 
 An example is presented below describing a 3 evenly spaced magnetic dipoles pointing in the positive y direction. The intensity start at 0 and linearly grows to be 100 at time 10.
-
+`0,0,100,10
+1,1,0,1
+2,1,0,1
+3,1,0,1`
 0,0,100,10
 1,1,0,1
 2,1,0,1
