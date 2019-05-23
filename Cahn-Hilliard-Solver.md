@@ -11,13 +11,13 @@ In order to modify the Cahn-Hilliard solver to work with a different initial con
 1) To change the initial condition, the method PhaseInitialCondition<dim>::value() must be altered to return the appropriate initial condtion at the given point p. The current initial condition programmed is a flat profile of height .06.
 
 2) To change the model parameters, the constructor for the CahnHilliardEquation object must be altered. The parameters that can be altered are
-eps - The interface thickness. This value dictates the thickness of the interface, so lower values may require for the mesh to have higher levels of maximum refinement in order to resolve the interface.
-gamma - The chemical potential mobility is a physical parameter.
-eta - The stabilization parameter for the convex-concave splitting. This value is loosely dependent on the interface thickness and based on my testing should be at least 1e-3 times eps. If eta is not small enough, the solution may not converge.
-numTimeSteps - The number of iterations of backward euler to perform.
-finalTime - The final time to solve to.
-maxInitialDataRefinement - The number of adaptive refinement/coarsening iterations to perform on the initial condtion.
-MaxMeshRefinement - The maximum number of times that a given element can be refined. As previously mentioned, this value is dependent on the interface thickness eps.
+* eps - The interface thickness. This value dictates the thickness of the interface, so lower values may require for the mesh to have higher levels of maximum refinement in order to resolve the interface.
+* gamma - The chemical potential mobility is a physical parameter.
+* eta - The stabilization parameter for the convex-concave splitting. This value is loosely dependent on the interface thickness and based on my testing should be at least 1e-3 times eps. If eta is not small enough, the solution may not converge.
+* numTimeSteps - The number of iterations of backward euler to perform.
+* finalTime - The final time to solve to.
+* maxInitialDataRefinement - The number of adaptive refinement/coarsening iterations to perform on the initial condtion.
+* maxMeshRefinement - The maximum number of times that a given element can be refined. As previously mentioned, this value is dependent on the interface thickness eps.
 
 3) To change the forcing functions for either the Phase equation or the Chemical Potential equation, modify the methods PhaseForcingFunction<dim>::value() or ChemicalPotentialForcingFunction<dim>::value(). These methods return the value of the appropriate forcing function at a given point p. For an example take a look at the implementation given in CahnHilliardUnitTest3 in the testing folder. It computes the forcing function to force a particular solution for the phase.
 
