@@ -9,7 +9,7 @@ For detailed information on the numerical procedure for solving the Cahn-Hilliar
 
 In order to modify the Cahn-Hilliard solver to work with a different initial condition, model parameters, or different forcing functions only a specific set of methods must be altered, i.e. most of the above classes just mentioned should remain unchanged.
 
-1) To change the initial condition, the method PhaseInitialCondition<dim>::value() must be altered to return the appropriate initial condtion at the given point p. The current initial condition programmed is a flat profile of height .06.
+1) To change the initial condition, the method PhaseInitialCondition<dim>::value() must be altered to return the appropriate initial condtion at the given point p. The current initial condition programmed is a flat profile of height .06. Due to the formulation of the numerical scheme, the chemical potential does not require an initial condition and thus only the phase needs to be specified.
 
 2) To change the model parameters, the constructor for the CahnHilliardEquation object must be altered. The parameters that can be altered are
 * eps - The interface thickness. This value dictates the thickness of the interface, so lower values may require for the mesh to have higher levels of maximum refinement in order to resolve the interface.
