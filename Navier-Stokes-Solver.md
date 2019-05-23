@@ -9,4 +9,7 @@ For detailed information on the numerical procedure for solving the Cahn-Hilliar
 In order to modify the Navier-Stokes solver to work with a different initial condition, different dirichlet boundary conditions, model parameters, or different forcing functions only a specific set of methods must be altered, i.e. most of the above classes just mentioned should remain unchanged. The methods to altering these are listed below:
 
 1) To change the initial condition, the method VelocityInitialCondition<dim>::value() must be altered to return the appropriate initial condition of the velocity at the given point p. Due to the formulation of the numerical scheme, the pressure does not require an initial condition and thus only the velocity needs to be specified. The current initial condition programmed is 0, which is the value of the forced solution 
-`f(x,y,t) = (-sin(t) * 2 * PI * sin(PI*x) * sin(PI*x) * sin(PI*y) * cos(PI*y)`
+`
+    f_x(x,y,t) = -sin(t) * 2 * PI * sin(PI*x) * sin(PI*x) * sin(PI*y) * cos(PI*y)
+    f_y(x,y,t) = sin(t) * 2 * PI * sin(PI*x) * cos(PI*x) * sin(PI*y) * sin(PI*y)
+`
