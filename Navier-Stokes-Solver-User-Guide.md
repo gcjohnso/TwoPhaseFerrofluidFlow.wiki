@@ -25,7 +25,7 @@ In order to modify the Navier-Stokes solver to work with a different initial con
 
 5) Update the filepath in the outputPhase() method to an output folder on your system. This folder is where the solution will be outputted.
 
-6) The shape/location of the mesh can be altered by changing the function NavierStokesEquation<dim>::initializeMesh(). The current function creates the square mesh [0,1]^2. For examples of other meshes, please refer to the deal.II tutorials.
+6) The shape/location of the mesh can be altered by changing the function NavierStokesEquation<dim>::initializeMesh(). The current function creates the square mesh [0,1]^2. For examples of other meshes, please refer to the deal.II tutorials or the documentation for GridGenerator.
 
 Finally, after making the above modifications to match the simulation you want to run, do the following. Include the .h file, then instantiate the object and call the run method, i.e.
 `
