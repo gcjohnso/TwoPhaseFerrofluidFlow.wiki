@@ -21,3 +21,15 @@ MaxMeshRefinement - The maximum number of times that a given element can be refi
 
 3) To change the forcing functions for either the Phase equation or the Chemical Potential equation, modify the methods PhaseForcingFunction<dim>::value() or ChemicalPotentialForcingFunction<dim>::value(). These methods return the value of the appropriate forcing function at a given point p. For an example take a look at the implementation given in CahnHilliardUnitTest3 in the testing folder. It computes the forcing function to force a particular solution for the phase.
 
+Finally, after making the above modifications to match the simulation you want to run do the following to run the solver. Include the .h file and then instantiate the object and then call the run method, i.e.
+`#include "../inc/CahnHilliardEquation.h"
+
+int main(int argc, char *argv[]){
+    using namespace dealii;
+    
+    Utilities::MPI::MPI_InitFinalize mpi_initialization(argc, argv);
+    
+    CahnHilliardEquation<2> CHEq;
+    CHEq.run();
+}`
+
