@@ -1,1 +1,3 @@
+This class has become deprecated as it has been included in the Cahn-Hilliard solver class.
+
 The Mesh class currently provides functionality to generate the initial meshes for both the Rosensweig instability and ferrofluid hedgehog configuration. By compiling and running the source code in the Mesh folder, two pictures of the grids will be generated. The first will have 10 elements in the x direction and 6 elements in the y direction. The second will have 15 elements in the x direction and 9 elements in the y direction. These pictures are currently present in the repository.
