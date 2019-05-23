@@ -32,6 +32,6 @@ int main(int argc, char *argv[]){
     
     CahnHilliardEquation<2> CHEq;
     CHEq.run();
-}
+    }
 `
 
