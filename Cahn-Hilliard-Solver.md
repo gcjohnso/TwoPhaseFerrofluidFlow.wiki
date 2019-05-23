@@ -4,6 +4,7 @@ The Cahn-Hilliard solver is located in the MainSource directory. It is a single 
 2) The system matrices, corresponding right hand sides, and preconditioners are assembled. These steps are accomplished by the methods: assembleCHMassAndStiffnessMatrices(), createCHPhaseMatrixAndPreconditioner(), and assembleCHRHS().
 3) Numerically solve the system. This is accomplished by the methods: createCHPhaseReducedRHS(), solveCHPhase(), and createCHChemicalPotentialReducedRHS().
 4) Output the solution and increase the timestep. Then repeat.
+
 For detailed information on the numerical procedure for solving the Cahn-Hilliard system refer to section 3.2 of Final.pdf.
 
 In order to modify the Cahn-Hilliard solver to work with a different initial condition, model parameters, or different forcing functions only a specific set of methods must be altered, i.e. most of the above classes just mentioned should remain unchanged.
