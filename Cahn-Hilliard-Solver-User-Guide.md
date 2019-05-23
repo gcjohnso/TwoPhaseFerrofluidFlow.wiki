@@ -24,6 +24,8 @@ In order to modify the Cahn-Hilliard solver to work with a different initial con
 
 4) Update the filepath in the outputPhase() method to an output folder on your system. This folder is where the solution will be outputted.
 
+5) The configuration of the initial mesh can be altered by changing the function CahnHilliardEquation<dim>::initializeMesh(). The current function created a rectangular mesh at the coordinates (0,0), (0,0.6), (1,0.6), (1,0) with 10 elements in the x-direction and 6 elements in y-direction. For examples of other meshes, please refer to the deal.II tutorials.
+
 Finally, after making the above modifications to match the simulation you want to run, do the following. Include the .h file, then instantiate the object and call the run method, i.e.
 `
 
