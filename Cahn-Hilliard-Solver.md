@@ -23,15 +23,15 @@ MaxMeshRefinement - The maximum number of times that a given element can be refi
 
 Finally, after making the above modifications to match the simulation you want to run do the following to run the solver. Include the .h file and then instantiate the object and then call the run method, i.e.
 `
-#include "../inc/CahnHilliardEquation.h"
+    #include "../inc/CahnHilliardEquation.h"
 
-int main(int argc, char *argv[]){
-    using namespace dealii;
+    int main(int argc, char *argv[]){
+        using namespace dealii;
     
-    Utilities::MPI::MPI_InitFinalize mpi_initialization(argc, argv);
+        Utilities::MPI::MPI_InitFinalize mpi_initialization(argc, argv);
     
-    CahnHilliardEquation<2> CHEq;
-    CHEq.run();
+        CahnHilliardEquation<2> CHEq;
+        CHEq.run();
     }
 `
 
